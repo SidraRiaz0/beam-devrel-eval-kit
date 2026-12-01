@@ -4,10 +4,7 @@ A public, reproducible harness that scores Reflection Beam
 (`Beam-1.0-501B-A23B`) on 30 real DevRel tasks and publishes the harness,
 prompts, traces, and results.
 
-Status: local scaffold, built 2026-11-29 from the draft scaffold in
-`beam-devrel-eval-kit-scaffold.md`. No repo created, nothing published,
-no Beam run made yet. Notion Project 1 is Building; this is the local
-scaffold ready to push to whichever repo home Sidra picks.
+Status: live on GitHub under SidraRiaz0, created 2026-12-01. No Beam run made yet. Notion Project 1 is Building.
 
 ## What it measures
 
